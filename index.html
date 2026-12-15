@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Huzaifa Yaseen's portfolio of machine learning systems, Python APIs, and AI automation.">
-  <meta name="theme-color" content="#101a15">
-  <meta property="og:title" content="Huzaifa Yaseen | AI & ML Engineer">
+  <meta name="description" content="Huzaifa Yasin's portfolio of machine learning systems, Python APIs, and AI automation.">
+  <meta name="theme-color" content="#080b17">
+  <meta property="og:title" content="Huzaifa Yasin | AI & ML Engineer">
   <meta property="og:description" content="Explore my machine learning systems, Python APIs, and AI automation projects.">
-  <title>Huzaifa Yaseen | AI & ML Engineer</title>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="portfolio.js"></script>
+  <title>Huzaifa Yasin | AI & ML Engineer</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script defer src="portfolio.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
   <header class="header">
     <div class="shell nav">
-      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">HY</span>Huzaifa Yaseen</a>
+      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">HY</span>Huzaifa Yasin</a>
       <nav aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
@@ -26,10 +27,13 @@
   </header>
 
   <main id="main">
-    <section class="shell hero" aria-labelledby="name">
+    <section class="hero" aria-labelledby="name">
+      <canvas class="network" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="shell hero-inner">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> AI / ML ENGINEER</p>
-        <h1 id="name">Huzaifa<br>Yaseen<span class="period">.</span></h1>
+        <h1 id="name"><span class="name-line"><span>Huzaifa</span></span><span class="name-line"><span>Yasin<span class="period">.</span></span></span></h1>
         <p class="lede">I build machine learning pipelines, Python APIs, and AI workflows that teams can run, test, and maintain.</p>
         <p class="location">Multan, Pakistan <span aria-hidden="true">·</span> BS Computer Science, FAST-NUCES</p>
         <div class="actions">
@@ -39,6 +43,7 @@
       </div>
 
       <figure class="flow">
+        <div class="flow-ambient" aria-hidden="true"></div>
         <figcaption><span class="flow-dot"></span> How the triage API works</figcaption>
         <ol class="flow-list">
           <li><span class="step">01</span><div><strong>Version the data</strong><small>DVC tracks two dataset versions</small></div></li>
@@ -50,6 +55,8 @@
           <button class="replay" type="button" hidden>Replay walkthrough</button>
         </div>
       </figure>
+      </div>
+      <div class="shell hero-controls"><button class="motion-toggle" type="button" hidden>Pause motion</button></div>
     </section>
 
     <section id="projects" class="shell section" aria-labelledby="projects-title">
