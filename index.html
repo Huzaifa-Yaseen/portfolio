@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Huzaifa Yaseen's portfolio of machine learning systems, Python APIs, and AI automation.">
+  <meta name="theme-color" content="#101a15">
+  <meta property="og:title" content="Huzaifa Yaseen | AI & ML Engineer">
+  <meta property="og:description" content="Explore my machine learning systems, Python APIs, and AI automation projects.">
+  <title>Huzaifa Yaseen | AI & ML Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell nav">
+      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">HY</span>Huzaifa Yaseen</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume" href="Huzaifa_Yaseen_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AI / ML ENGINEER</p>
+        <h1 id="name">Huzaifa<br>Yaseen<span class="period">.</span></h1>
+        <p class="lede">I build machine learning pipelines, Python APIs, and AI workflows that teams can run, test, and maintain.</p>
+        <p class="location">Multan, Pakistan <span aria-hidden="true">·</span> BS Computer Science, FAST-NUCES</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/Huzaifa-Yaseen">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <figure class="flow">
+        <figcaption><span class="flow-dot"></span> How the triage API works</figcaption>
+        <ol class="flow-list">
+          <li><span class="step">01</span><div><strong>Version the data</strong><small>DVC tracks two dataset versions</small></div></li>
+          <li><span class="step">02</span><div><strong>Train the classifier</strong><small>scikit-learn pipeline</small></div></li>
+          <li><span class="step">03</span><div><strong>Serve predictions</strong><small>FastAPI · Docker Compose</small></div></li>
+        </ol>
+        <div class="flow-footer">
+          <div class="flow-result"><span class="check" aria-hidden="true">✓</span> 9 API tests passed</div>
+          <button class="replay" type="button" hidden>Replay walkthrough</button>
+        </div>
+      </figure>
+    </section>
+
+    <section id="projects" class="shell section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Selected projects</h2>
+        <p>Machine learning, automation, and software engineering</p>
+      </div>
+
+      <div class="project-filters" role="group" aria-label="Filter projects" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="mlops" aria-pressed="false">MLOps</button>
+        <button type="button" data-filter="ai" aria-pressed="false">AI &amp; automation</button>
+        <button type="button" data-filter="software" aria-pressed="false">Software</button>
+      </div>
+      <p class="screen-reader" role="status" id="project-count"></p>
+      <article class="featured">
+        <div class="featured-copy">
+          <p class="category">MLOPS / CLASSIFICATION</p>
+          <h3>Breast Cancer Triage API</h3>
+          <p>An educational service that classifies cell-nucleus measurements with a reproducible training pipeline and a containerized inference API.</p>
+          <ul class="tags" aria-label="Technologies"><li>DVC</li><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>pytest</li></ul>
+          <details>
+            <summary>Read case study</summary>
+            <p>I tracked two dataset versions with DVC, added a malignant recall threshold to the training pipeline, and built a multi-stage Docker image. I tested the API with pytest and configured Docker Compose for local use. The recall result applies to the project’s test split. The API is for educational use.</p>
+          </details>
+        </div>
+        <div class="metrics">
+          <div><strong>100<span>%</span></strong><span>Malignant recall on the project test split</span></div>
+          <div><strong>9</strong><span>API tests passed</span></div>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="project" data-category="mlops">
+          <p class="category">MLOPS / ORCHESTRATION</p>
+          <h3>PropVal Analytics</h3>
+          <p>Airflow retrains and compares California Housing models, promotes a challenger that clears the evaluation gate, and runs batch scoring. FastAPI serves the active model to a Streamlit client.</p>
+          <ul class="tags" aria-label="Technologies"><li>Airflow</li><li>FastAPI</li><li>Streamlit</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/propval-mlops-a03">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="ai">
+          <p class="category">AI / EDUCATION</p>
+          <h3>DevLingo</h3>
+          <p>My final-year project personalizes programming practice with skill assessment, AI-generated learning material, coding exercises, and progress tracking.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>Firestore</li></ul>
+        </article>
+        <article class="project" data-category="ai">
+          <p class="category">AI / SALES AUTOMATION</p>
+          <h3>VoltOps</h3>
+          <p>Battery sales workflow that identifies laptop models, checks inventory, generates quotes, and sends uncertain matches to a Next.js dashboard for human review.</p>
+          <ul class="tags" aria-label="Technologies"><li>n8n</li><li>Next.js</li><li>REST APIs</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/VoltOps-Battery_Automation">View dashboard source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="ai">
+          <p class="category">AI / MEDIA AUTOMATION</p>
+          <h3>AI Content Factory</h3>
+          <p>An n8n pipeline that coordinates research, SEO, script review, voiceover, video assets, and YouTube publishing across eight stages.</p>
+          <ul class="tags" aria-label="Technologies"><li>n8n</li><li>Gemini</li><li>Local AI models</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/AI-Content-Factory">View workflows <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="mlops">
+          <p class="category">MLOPS / CONTINUOUS INTEGRATION</p>
+          <h3>Wine ML Pipeline</h3>
+          <p>A training and evaluation workflow with automated tests and a model quality gate in GitHub Actions.</p>
+          <ul class="tags" aria-label="Technologies"><li>scikit-learn</li><li>MLflow</li><li>GitHub Actions</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/wine-mlops-pipeline">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="mlops">
+          <p class="category">MLOPS / CLASSIFICATION</p>
+          <h3>Iris Classification API</h3>
+          <p>A classroom demo that serves a Random Forest classifier through a Dockerized FastAPI endpoint. The model scored 90% accuracy on the held-out split.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Docker</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/mlops-iris-fastapi">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="software">
+          <p class="category">WEB / STOREFRONT</p>
+          <h3>Nuraan</h3>
+          <p>A silver jewelry storefront with product browsing and search, built with JavaScript and deployed on Vercel.</p>
+          <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js</li><li>Vercel</li></ul>
+          <div class="project-actions">
+            <a class="project-link" href="https://github.com/Huzaifa-Yaseen/Nuraan">View source <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://nuraan-jeq8.vercel.app">Live site <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project" data-category="software">
+          <p class="category">SYSTEMS / SIMULATION</p>
+          <h3>Mini Operating System</h3>
+          <p>A C++ command-line simulation of process management, CPU scheduling, memory allocation, and basic file operations.</p>
+          <ul class="tags" aria-label="Technologies"><li>C++</li><li>CPU scheduling</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/operating-system">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" data-category="software">
+          <p class="category">WEB / E-COMMERCE</p>
+          <h3>Huzix Shopify Store</h3>
+          <p>A Shopify storefront project for Huzix, an online shop with a general merchandise catalog.</p>
+          <ul class="tags" aria-label="Technologies"><li>Shopify</li><li>E-commerce</li></ul>
+          <a class="project-link" href="https://github.com/Huzaifa-Yaseen/shopify-store">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="shell section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+      <div class="experience-grid">
+        <article>
+          <p class="category">JUN–OCT 2026</p>
+          <h3>Xonfo Solutions</h3>
+          <p class="job">Team Lead &amp; AI Automation Intern</p>
+          <p>Led a seven-person team on AI automation projects and helped deliver a battery sales workflow from laptop identification through order creation.</p>
+        </article>
+        <article>
+          <p class="category">JUN–SEP 2025</p>
+          <h3>Ezitech Institute</h3>
+          <p class="job">App &amp; Web Development Intern</p>
+          <p>Built Flutter applications for home electrical control and collaborated on a bus booking app.</p>
+        </article>
+      </div>
+      <div class="skills">
+        <h3>Technical skills</h3>
+        <ul class="tags" aria-label="Technical skills">
+          <li>Python</li><li>FastAPI</li><li>scikit-learn</li><li>DVC</li><li>Docker</li><li>MLflow</li><li>Airflow</li><li>GitHub Actions</li><li>pytest</li><li>n8n</li><li>React</li><li>Next.js</li><li>PostgreSQL</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="shell footer-inner">
+      <div><h2>Get in touch</h2><a class="email" href="mailto:huzaifayaseen989@gmail.com">huzaifayaseen989@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/huzaifa-yaseen-172189362/">LinkedIn ↗</a>
+        <a href="https://github.com/Huzaifa-Yaseen">GitHub ↗</a>
+        <a href="https://github.com/Huzaifa-Yaseen/Huzaifa-Yaseen">GitHub profile README ↗</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
